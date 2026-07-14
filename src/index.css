@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Brittany Signature";
+  src: url("./assets/BrittanySignature.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-italiana: "Italiana", serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-script: "Parisienne", cursive;
+  --font-comfortaa: "Comfortaa", sans-serif;
+  --font-brittany: "Brittany Signature", cursive;
+  --font-allura: "Alex Brush", cursive;
+  
+  --color-brand-pink: #425741;
+  --color-brand-green: #8ba88f;
+  --color-brand-gold: #c3a17e;
+  --color-brand-pink-hover: #314231;
+  --color-brand-green-hover: #76937a;
+  --color-bg-cream: #faf6f0;
+  --color-bg-sand: #f2e9de;
+  --color-bg-pink-light: #f0f4ef;
+  --color-bg-green-light: #f1f6f2;
+  --color-text-dark: #3d3531;
+}
+
+/* Base style tweaks for smoother rendering and scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--font-text-dark);
+  background-color: #faf6f0; /* Default to gorgeous, warm cream background */
+  overflow-x: hidden;
+}
+
+/* Custom delicate leaf or floral accent backgrounds if needed */
+.bg-organic-pattern {
+  background-color: #faf6f0;
+  background-image: radial-gradient(#425741 0.5px, transparent 0.5px), radial-gradient(#8ba88f 0.5px, #faf6f0 0.5px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  background-opacity: 0.05;
+}
+
+/* Accordion transition styles if needed */
+.accordion-content {
+  transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+}
+

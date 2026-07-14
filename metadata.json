@@ -1,0 +1,6 @@
+{
+  "name": "Ísis Helena Pavarini - Fonoaudiologia",
+  "description": "Site profissional, delicado e moderno para a fonoaudióloga Ísis Helena Pavarini. Atendimento humanizado, leve e acolhedor em fonoaudiologia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
